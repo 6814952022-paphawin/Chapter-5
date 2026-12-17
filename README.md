@@ -26,7 +26,7 @@ pip install requests
 
 # ติดตั้งสำหรับการทดสอบ Asynchronous
 pip install aiohttp
-```bash
+```
 
 <img width="431" height="396" alt="สกรีนช็อต 2026-12-17 095950" src="https://github.com/user-attachments/assets/321f7237-88b6-437e-a227-b800402c7324" />
 <img width="952" height="165" alt="สกรีนช็อต 2026-12-17 100205" src="https://github.com/user-attachments/assets/7212d8a8-bc37-4561-b356-b13e6c0817c4" />
